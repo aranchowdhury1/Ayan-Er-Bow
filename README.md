@@ -6,7 +6,7 @@
 
 
 > ❖ **`আপনার মেসেঞ্জারকে নিয়ে যান আরও এক ধাপ উপরে!
-আরও স্মার্ট, সহজ ও আধুনিক Messenger Experience-এর জন্য ব্যবহার করুন SHAHADAT CHAT BOT — আপনার মেসেঞ্জারের জন্য একটি Powerful Multi-Device Bot!`**
+আরও স্মার্ট, সহজ ও আধুনিক Messenger Experience-এর জন্য ব্যবহার করুন Azahar Chat Bpt — আপনার মেসেঞ্জারের জন্য একটি Powerful Multi-Device Bot!`**
 
 </div>
 
@@ -242,10 +242,10 @@ module.exports.config = {
 
 | তথ্য | বিবরণ |
 | :--- | :--- |
-| **Name** | **SHAHADAT SAHU** |
+| **Name** | **AZAHAR HOSSAIN** |
 | **Age** | 18+ |
-| **Location** | KHAGRACHARI, BANGLADESH |
-| **Role** | STUDENT • DEVELOPER |
+| **Location** | BRAMONBARIYA  |BANGLADESH 
+| **Role** STUDENT• DEVELOPER |
 
 </div>
 
@@ -267,21 +267,21 @@ module.exports.config = {
 
 <p>
   <b>Facebook</b>    
-  <a href="https://facebook.com/100044713412032">
+  <a href="https://facebook.com/61573304152015">
     <img src="https://img.shields.io/badge/CLICK%20NOW-1877F2?style=for-the-badge&logo=facebook&logoColor=white" width="150" alt="Facebook">
   </a>
 </p>
 
 <p>
   <b>Messenger</b>  
-  <a href="https://m.me/100044713412032">
+  <a href="https://m.me/61573304152015">
     <img src="https://img.shields.io/badge/MESSAGE%20ME-0084FF?style=for-the-badge&logo=messenger&logoColor=white" width="150" alt="Messenger">
   </a>
 </p>
 
 <p>
   <b>WhatsApp</b>    
-  <a href="https://wa.me/01882333052">
+  <a href="https://wa.me/01864955670">
     <img src="https://img.shields.io/badge/CHAT%20NOW-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" width="150" alt="WhatsApp">
   </a>
 </p>
@@ -294,10 +294,10 @@ module.exports.config = {
 বিশেষ প্রয়োজন ছাড়া অনুগ্রহ করে অ্যাডমিনকে ডিস্টার্ব করবেন না। ধন্যবাদ!
 
 <p align="center">
-  <a href="https://wa.me/+8801882333052?text=Assalamualaikum%20Admin%20SHAHADAT%20SAHU%20Need%20Help%20Please%20Brother%20🫶">
+  <a href="https://wa.me/+8801864955670?text=Assalamualaikum%20Admin%20SHAHADAT%20SAHU%20Need%20Help%20Please%20Brother%20🫶">
     <img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
   </a>
-  <a href="https://m.me/100044713412032">
+  <a href="https://m.me/61573304152015">
     <img alt="Messenger" src="https://img.shields.io/badge/Messenger-00B2FF?style=for-the-badge&logo=messenger&logoColor=white">
   </a>
 </p>
