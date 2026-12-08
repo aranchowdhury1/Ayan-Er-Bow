@@ -92,7 +92,7 @@ module.exports.run = async function ({
     "https://postimg.cc/7JDVv9Tp",
     "https://postimg.cc/7JDVv9Tp",
     "https://postimg.cc/7JDVv9Tp",
-    "https://i.imgur.com/5dG8PS5.jpeg"
+    "https://postimg.cc/7JDVv9Tp"
   ];
 
   const imgLink =
