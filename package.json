@@ -1,7 +1,7 @@
 {
   "name": "rahad-chat-bot",
   "version": "3.0.0",
-  "description": "Made By SHAHADAT SAHU",
+  "description": "Made By RAHAD HOSSAIN",
   "main": "Main.js",
   "engines": {
     "node": "22.x",
@@ -26,7 +26,7 @@
     "shahadat sahu",
     "shahadat chat bot"
   ],
-  "author": "SHAHADAT SAHU",
+  "author": "RAHAD HOSSAIN",
   "license": "MIT",
   "bugs": {
     "url": "https://gitlab.com/shahadat-sahu/SHAHADAT-CHAT-BOT/issues"
