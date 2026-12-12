@@ -39,10 +39,10 @@ wa.me/01864955670
 `;
 
   const images = [
-    "https://i.imgur.com/hPtliXo.jpeg",
-    "https://i.imgur.com/cwd64Av.jpeg",
-    "https://i.imgur.com/L7txp4M.jpeg",
-    "https://i.imgur.com/5dG8PS5.jpeg"
+    "https://i.imgur.com/JVS9Qia.jpeg",
+    "https://i.imgur.com/E9pdIYL.jpeg",
+    "https://i.imgur.com/8xgC54o.jpeg",
+    "https://i.imgur.com/YZSR4tm.jpeg"
   ];
 
   const randomImg =
