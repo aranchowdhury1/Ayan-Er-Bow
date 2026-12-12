@@ -89,10 +89,10 @@ module.exports.run = async function ({
  😍${botName}😘`;
 
   const imgLinks = [
-    "https://imgur.com/gallery/jdrj5Ye",
-    "https://imgur.com/gallery/XQiDbkZ",
-    "https://imgur.com/gallery/Ge8OHUP",
-    "https://imgur.com/gallery/6SpWxLb"
+    "https://i.imgur.com/JVS9Qia.jpeg",
+    "https://i.imgur.com/E9pdIYL.jpeg",
+    "https://i.imgur.com/8xgC54o.jpeg",
+    "https://i.imgur.com/YZSR4tm.jpeg"
   ];
 
   const imgLink =
