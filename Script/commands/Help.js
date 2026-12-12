@@ -30,9 +30,9 @@ module.exports.languages = {
 };
 
 const helpImages = [
-  "https://imgur.com/gallery/jdrj5Ye",
-  "https://imgur.com/gallery/XQiDbkZ",
-  "https://imgur.com/gallery/Ge8OHUP",
+  "https://i.imgur.com/L7txp4M.jpeg",
+  "https://i.imgur.com/5dG8PS5.jpeg",
+  "https://i.imgur.com/hPtliXo.jpeg",
   "https://imgur.com/gallery/6SpWxLb"
 ];
 
