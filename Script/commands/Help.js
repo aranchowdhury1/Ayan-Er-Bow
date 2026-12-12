@@ -30,10 +30,10 @@ module.exports.languages = {
 };
 
 const helpImages = [
-  "https://i.imgur.com/YRXAKIt.jpeg",
-  "https://i.imgur.com/YRXAKIt.jpeg",
-  "https://i.imgur.com/YRXAKIt.jpeg",
-  "https://i.imgur.com/6SpWxLb.jpeg"
+  "https://i.imgur.com/JVS9Qia.jpeg",
+  "https://i.imgur.com/E9pdIYL.jpeg",
+  "https://i.imgur.com/8xgC54o.jpeg",
+  "https://i.imgur.com/YZSR4tm.jpeg"
 ];
 
 function getPrefix(threadID) {
