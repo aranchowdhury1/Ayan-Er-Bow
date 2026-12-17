@@ -27,17 +27,28 @@ module.exports = function ({ models }) {
 		};
 	}
 
-	async function setData(userID, options = {}) {
-		if (typeof options != 'object' && !Array.isArray(options)) throw global.getText("currencies", "needObject");
-		try {
-			(await Currencies.findOne({ where: { userID } })).update(options);
-			return true;
-		} 
-		catch (error) {
-			console.error(error);
-			throw new Error(error);
+	
+async function setData(userID, options = {}) {
+	if (typeof options != 'object' && !Array.isArray(options))
+		throw global.getText("currencies", "needObject");
+
+	try {
+		const data = await Currencies.findOne({ where: { userID } });
+
+		if (data) {
+			await data.update(options);
+		} else {
+			await Currencies.create({ userID, ...options });
 		}
+
+		return true;
 	}
+	catch (error) {
+		console.error(error);
+		throw new Error(error);
+	}
+}
+
 
 	async function delData(userID) {
 		try {
